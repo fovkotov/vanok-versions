@@ -1,0 +1,1346 @@
+{
+  "board": [
+    {
+      "version": "d0c4031",
+      "date": "2026-10-17",
+      "title": "Publish the current board, stamp and apple imprints, and the stamp scale so GitHub Pages serves the working site.",
+      "link": "v/board/d0c4031/",
+      "source": "https://github.com/fovkotov/vanok/commit/d0c4031492c9717c8806ccdc982216b8ad444b16"
+    },
+    {
+      "version": "30dd090",
+      "date": "2026-10-17",
+      "title": "Leave a facsimile or a half-apple on the clicked spot, with the G panel keeping the baked poses and a slight squash, and double the header band while the page scrolls.",
+      "link": "v/board/30dd090/",
+      "source": "https://github.com/fovkotov/vanok/commit/30dd09010c2f153ea26551772434dce048c2a57a"
+    },
+    {
+      "version": "786e05d",
+      "date": "2026-10-16",
+      "title": "Serve board and stamp images as WebP so the page loads lighter, and answer board clicks with the stamp and falling objects.",
+      "link": "v/board/786e05d/",
+      "source": "https://github.com/fovkotov/vanok/commit/786e05d4e78294e90998aefcc5e57dbec2c1289f"
+    },
+    {
+      "version": "926eb7b",
+      "date": "2026-10-16",
+      "title": "Publish the board page so GitHub Pages can serve the current site.",
+      "link": "v/board/926eb7b/",
+      "source": "https://github.com/fovkotov/vanok/commit/926eb7bd8ab18b43a328a7ae402b8080787fd25b"
+    },
+    {
+      "version": "9bb5aad",
+      "date": "2026-10-12",
+      "title": "Publish the stamp press animation as the GitHub Pages entry.",
+      "link": "v/board/9bb5aad/",
+      "source": "https://github.com/fovkotov/vanok/commit/9bb5aadbc7107beb3c62e8a253784c7b67cb7847"
+    }
+  ],
+  "stairs": [
+    {
+      "version": "409c06f",
+      "date": "2026-12-07",
+      "title": "Update mobile Supermetal cover and curate Sub Urban posters",
+      "link": "v/stairs/409c06f/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/409c06f6fa0f6618b3814a9eabb6dbd220636081"
+    },
+    {
+      "version": "0381abd",
+      "date": "2026-12-07",
+      "title": "Keep only the header apple in 3D on the portfolio",
+      "link": "v/stairs/0381abd/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/0381abdf547b5db42fe9c63f630ad8bc724873b3"
+    },
+    {
+      "version": "178a46b",
+      "date": "2026-12-07",
+      "title": "Avoid idle WebGL rendering in desktop signoff",
+      "link": "v/stairs/178a46b/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/178a46bb8842a2a04d61b41b6f43f660bc743661"
+    },
+    {
+      "version": "6d41371",
+      "date": "2026-12-07",
+      "title": "Remove mobile terminal tread and preload the next desktop cover",
+      "link": "v/stairs/6d41371/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/6d4137177bb4116690a558ec3b4dd40f28ac2db0"
+    },
+    {
+      "version": "f762eac",
+      "date": "2026-12-07",
+      "title": "Skip offscreen desktop step painting and reuse tread geometry",
+      "link": "v/stairs/f762eac/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/f762eac0bba9b399898af9fc55a82d28cc27b3e4"
+    },
+    {
+      "version": "53c71dd",
+      "date": "2026-12-07",
+      "title": "Restore the header apple entrance in desktop Safari",
+      "link": "v/stairs/53c71dd/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/53c71ddf50a80f91e613db96eb3852c79bd7d83f"
+    },
+    {
+      "version": "0a54db1",
+      "date": "2026-12-07",
+      "title": "Inset the Beach Rock Hotel cover on mobile",
+      "link": "v/stairs/0a54db1/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/0a54db1c39f153be56815fca17af1ceff8e1c271"
+    },
+    {
+      "version": "403132c",
+      "date": "2026-12-07",
+      "title": "Match the final mobile tread to the other steps",
+      "link": "v/stairs/403132c/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/403132cd801ffc017cb0d4ea80d2e51b6a01c9fd"
+    },
+    {
+      "version": "5ff85e6",
+      "date": "2026-12-07",
+      "title": "Speed up and simplify scroll dot transitions",
+      "link": "v/stairs/5ff85e6/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/5ff85e632a92c7f82c9dd8913505a90dd2e634f1"
+    },
+    {
+      "version": "ec675f9",
+      "date": "2026-12-07",
+      "title": "Add optional scroll sparkles to the G panel",
+      "link": "v/stairs/ec675f9/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/ec675f94c1e972a3fec23b36ca0f2c5e81f8e2b0"
+    },
+    {
+      "version": "89f6454",
+      "date": "2026-12-06",
+      "title": "Start desktop thumbnail motion earlier",
+      "link": "v/stairs/89f6454/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/89f6454ad68e96c0147be080f3b3c5dfab4d375c"
+    },
+    {
+      "version": "ab36d4c",
+      "date": "2026-12-06",
+      "title": "Add yellow tread marking blend modes to the G panel",
+      "link": "v/stairs/ab36d4c/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/ab36d4ca8b87dfbb425374d34d9f659c652b7f5e"
+    },
+    {
+      "version": "13399a6",
+      "date": "2026-12-06",
+      "title": "Align mobile steps and show signature library above the portfolio",
+      "link": "v/stairs/13399a6/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/13399a68a59f3a60091ecb68b919f34e9a93c050"
+    },
+    {
+      "version": "212a2e8",
+      "date": "2026-12-06",
+      "title": "Restore mobile apple taps and reveal the next cover",
+      "link": "v/stairs/212a2e8/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/212a2e8b24972fd176fb47aa9e818c824d0eae8f"
+    },
+    {
+      "version": "e951322",
+      "date": "2026-12-06",
+      "title": "Scatter thumbnails and slide them around the tread corner",
+      "link": "v/stairs/e951322/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/e95132262cdb61753ed384589b1b2e1175fb3fe4"
+    },
+    {
+      "version": "e30dd91",
+      "date": "2026-12-06",
+      "title": "Anchor Safari tread ribs and lift the mobile signature button",
+      "link": "v/stairs/e30dd91/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/e30dd91c0c8a0ff92f622dc4f1561589ba148429"
+    },
+    {
+      "version": "4eae708",
+      "date": "2026-12-06",
+      "title": "Restore Safari tread perspective and show lettering immediately",
+      "link": "v/stairs/4eae708/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/4eae7086079b0623010ddb2d2bc2fe1f128e6df3"
+    },
+    {
+      "version": "da733b3",
+      "date": "2026-12-06",
+      "title": "Use static previews and aligned escalator steps in Safari",
+      "link": "v/stairs/da733b3/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/da733b3161087e02fe734c4b97362f342e432b75"
+    },
+    {
+      "version": "013ca02",
+      "date": "2026-12-06",
+      "title": "Smooth thumbnail takeoff and add the final escalator tread",
+      "link": "v/stairs/013ca02/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/013ca02ff4b2fd26f9d1a4760bc7ed25d44aa802"
+    },
+    {
+      "version": "40f802c",
+      "date": "2026-12-04",
+      "title": "Lift portfolio thumbnails from escalator treads",
+      "link": "v/stairs/40f802c/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/40f802c63e7657cbb5f4748d3fc4bdf679d9ab6e"
+    },
+    {
+      "version": "d7f0cb5",
+      "date": "2026-12-04",
+      "title": "Refine lettering strokes and reduce scroll rendering work",
+      "link": "v/stairs/d7f0cb5/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/d7f0cb5f8cfe1832e8c8c72a5b0c1a2f2b1ffd77"
+    },
+    {
+      "version": "aa7b334",
+      "date": "2026-12-04",
+      "title": "Stabilize escalator rendering and refine portfolio presentation",
+      "link": "v/stairs/aa7b334/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/aa7b334b27a7224b758bf893735752add011539d"
+    },
+    {
+      "version": "b1e9d7d",
+      "date": "2026-12-02",
+      "title": "Simplify scrolling and show white OOES thumbnails on black",
+      "link": "v/stairs/b1e9d7d/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/b1e9d7df4feb9fe1d71d7088ed9ef09c26e812fe"
+    },
+    {
+      "version": "f76084c",
+      "date": "2026-12-02",
+      "title": "Update portfolio themes, mobile thumbnail navigation and project galleries",
+      "link": "v/stairs/f76084c/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/f76084cc22adad18980829eecf1e62adcebdc2ba"
+    },
+    {
+      "version": "66c21f5",
+      "date": "2026-12-02",
+      "title": "Remove visible loader percentage and correct Carnival Records caption",
+      "link": "v/stairs/66c21f5/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/66c21f5a6963769bdad4edbbd499518c843e6210"
+    },
+    {
+      "version": "4b6a960",
+      "date": "2026-12-02",
+      "title": "Tune desktop escalator preset and enlarge hover previews",
+      "link": "v/stairs/4b6a960/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/4b6a96056eb96fb09a7b9a97a5acb949f6f444fd"
+    },
+    {
+      "version": "9b786ca",
+      "date": "2026-12-01",
+      "title": "Restore responsive animated lion loader",
+      "link": "v/stairs/9b786ca/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/9b786ca04eceaee06024214ebf2b265558ead80e"
+    },
+    {
+      "version": "1bb7571",
+      "date": "2026-12-01",
+      "title": "Show merch photograph and black desktop preview backgrounds",
+      "link": "v/stairs/1bb7571/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/1bb7571793173ab11b90bcf46df11d12c815c3a2"
+    },
+    {
+      "version": "f9c7003",
+      "date": "2026-12-01",
+      "title": "Keep original loader artwork and streamline scrolling",
+      "link": "v/stairs/f9c7003/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/f9c7003f9e08cb3326067af6b0045ad5b4b903d8"
+    },
+    {
+      "version": "769b795",
+      "date": "2026-12-01",
+      "title": "Sync mobile fullscreen crops with Figma",
+      "link": "v/stairs/769b795/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/769b7954aeb667e9778968d4a91547efc4d458fe"
+    },
+    {
+      "version": "d86ce75",
+      "date": "2026-12-01",
+      "title": "Refine mobile covers and stabilize portfolio signoff",
+      "link": "v/stairs/d86ce75/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/d86ce75cc2bcdb6d27e3f5b0a1e4943922bb5681"
+    },
+    {
+      "version": "c5a89d5",
+      "date": "2026-12-01",
+      "title": "Fit selected fullscreen previews on mobile",
+      "link": "v/stairs/c5a89d5/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/c5a89d570c86ca9b4e3c4ac75de935a45ae91ca6"
+    },
+    {
+      "version": "9514dd9",
+      "date": "2026-11-30",
+      "title": "Update portfolio case galleries and mobile previews",
+      "link": "v/stairs/9514dd9/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/9514dd90ee8d1895dc15659f745a095415a4d568"
+    },
+    {
+      "version": "4d180c6",
+      "date": "2026-11-30",
+      "title": "Refine mobile portfolio previews and signoff",
+      "link": "v/stairs/4d180c6/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/4d180c6613f134c1ea64164bc58d91e201913154"
+    },
+    {
+      "version": "c7ef51e",
+      "date": "2026-11-29",
+      "title": "Loop the mobile thumbnail carousel",
+      "link": "v/stairs/c7ef51e/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/c7ef51eed73d9fb06432dcffd07db2df04de032c"
+    },
+    {
+      "version": "61d36c8",
+      "date": "2026-11-29",
+      "title": "Publish latest case layouts and mobile refinements",
+      "link": "v/stairs/61d36c8/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/61d36c8a1c397b5ef3e2e93253c81fc3d2265d21"
+    },
+    {
+      "version": "d432cdb",
+      "date": "2026-11-29",
+      "title": "Update portfolio cases and clear the mobile intro",
+      "link": "v/stairs/d432cdb/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/d432cdb36abbd93e0780a2edbc8daf885952ca08"
+    },
+    {
+      "version": "702f1c3",
+      "date": "2026-11-28",
+      "title": "Update case previews and replay the header apple",
+      "link": "v/stairs/702f1c3/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/702f1c3c291330ed544575634f64121c8c5a0a36"
+    },
+    {
+      "version": "40e7258",
+      "date": "2026-11-27",
+      "title": "Center mobile thumbnail previews and soften dark theme treads",
+      "link": "v/stairs/40e7258/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/40e725858ea391b63c42a9b811bcdafc9d1d6d15"
+    },
+    {
+      "version": "2457f10",
+      "date": "2026-11-27",
+      "title": "Add three portfolio themes and reveal the mobile entrance tread",
+      "link": "v/stairs/2457f10/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/2457f103a9d8ddb403dc2a6070d28266d6ccd305"
+    },
+    {
+      "version": "9616172",
+      "date": "2026-11-27",
+      "title": "Restore mobile intro momentum and reshape the apple loop",
+      "link": "v/stairs/9616172/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/96161727a092b89677c32ed4412c99d72458f7c7"
+    },
+    {
+      "version": "d8bb599",
+      "date": "2026-11-27",
+      "title": "Refine mobile apple motion and pin the intro navigation",
+      "link": "v/stairs/d8bb599/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/d8bb5999301466a4d12fbd15e5dcceb36461d5db"
+    },
+    {
+      "version": "e0fd798",
+      "date": "2026-11-27",
+      "title": "Speed up the portfolio opening and use the shared 3D apple on mobile",
+      "link": "v/stairs/e0fd798/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/e0fd7989cbb3bc4c2ea40df473a0ac54accc8008"
+    },
+    {
+      "version": "1cba935",
+      "date": "2026-11-27",
+      "title": "Make the loader stripes seamless and match the lion to the site blue",
+      "link": "v/stairs/1cba935/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/1cba9355046df95ff51451a5d4312039bf11934a"
+    },
+    {
+      "version": "6964905",
+      "date": "2026-11-27",
+      "title": "Publish the full-quality portfolio loader and interaction updates",
+      "link": "v/stairs/6964905/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/6964905cab97e03a29f122135dba7f1154fec5e2"
+    },
+    {
+      "version": "6f0caf4",
+      "date": "2026-11-27",
+      "title": "Scale the portfolio scene in design units across viewports",
+      "link": "v/stairs/6f0caf4/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/6f0caf45fd94195c35e7cda9c49d8187412e634f"
+    },
+    {
+      "version": "00bbee0",
+      "date": "2026-11-27",
+      "title": "Release the responsive Vanök portfolio",
+      "link": "v/stairs/00bbee0/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/00bbee0dc584e0810f48af6d4a2e3f6f026e0199"
+    },
+    {
+      "version": "29d18b8",
+      "date": "2026-11-23",
+      "title": "Lower the desktop escalator entrance",
+      "link": "v/stairs/29d18b8/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/29d18b80da5ff08ba258eca0f50545292a723bc2"
+    },
+    {
+      "version": "ef71b1b",
+      "date": "2026-11-23",
+      "title": "Sync the latest published Vanök previews",
+      "link": "v/stairs/ef71b1b/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/ef71b1b8da280fa7bc3ad9b302ef576e2234a0c2"
+    },
+    {
+      "version": "04216b4",
+      "date": "2026-11-22",
+      "title": "Correct Euphoria and Wild East hover media",
+      "link": "v/stairs/04216b4/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/04216b4f7c03a93ef69e25e75fa5b7be797f728c"
+    },
+    {
+      "version": "86dd2d0",
+      "date": "2026-11-22",
+      "title": "Animate poster previews in high resolution",
+      "link": "v/stairs/86dd2d0/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/86dd2d0e97a6bf353a337316a018907d88d108d0"
+    },
+    {
+      "version": "964c238",
+      "date": "2026-11-22",
+      "title": "Publish the updated Vanök escalator portfolio",
+      "link": "v/stairs/964c238/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/964c238df925cd05fe74ca5d46376cc0835d0894"
+    }
+  ],
+  "teaser": [
+    {
+      "version": "ce39a11",
+      "date": "2026-11-28",
+      "title": "Update desktop and mobile designer biographies",
+      "link": "v/teaser/ce39a11/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/ce39a1150cd2ed1de2ac3622616c6d0e42c04975"
+    },
+    {
+      "version": "94886a8",
+      "date": "2026-11-25",
+      "title": "Add factual SEO metadata canonical and sitemap without visual changes",
+      "link": "v/teaser/94886a8/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/94886a8bfb2bb86ef3e614a41fd18732f331915a"
+    },
+    {
+      "version": "5bdc0b2",
+      "date": "2026-11-25",
+      "title": "Use local Three.js and reveal intro without inactive assets",
+      "link": "v/teaser/5bdc0b2/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5bdc0b2f3aefdad2995e5f5c53b6e71a397ffe97"
+    },
+    {
+      "version": "a6649f6",
+      "date": "2026-11-22",
+      "title": "Halve loading stripe width",
+      "link": "v/teaser/a6649f6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a6649f6d968000bb0147ba59448b24f2e02e8721"
+    },
+    {
+      "version": "dc07af1",
+      "date": "2026-11-22",
+      "title": "Add stepped striped loading placeholder from Figma",
+      "link": "v/teaser/dc07af1/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/dc07af11070e900cc1915c646fe0607a67783204"
+    },
+    {
+      "version": "51291f5",
+      "date": "2026-11-22",
+      "title": "Restore original transparent catalog images",
+      "link": "v/teaser/51291f5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/51291f5f4bb71730a26e582d1a93835fb33bea70"
+    },
+    {
+      "version": "60a0dd5",
+      "date": "2026-11-22",
+      "title": "Lower desktop star lettering to reference position",
+      "link": "v/teaser/60a0dd5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/60a0dd587d2c139bcd2350397e6ce70226821b3b"
+    },
+    {
+      "version": "c7aaa33",
+      "date": "2026-11-22",
+      "title": "Serve progressive JPEG catalog previews on solid themes",
+      "link": "v/teaser/c7aaa33/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c7aaa33cc2ddbc2b4c3cb1ecd6153ac3553518da"
+    },
+    {
+      "version": "cd87664",
+      "date": "2026-11-21",
+      "title": "Remove total count from stamp library title",
+      "link": "v/teaser/cd87664/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/cd876640441a99ebe6985474de5bd9f660b704e8"
+    },
+    {
+      "version": "8e933a6",
+      "date": "2026-11-21",
+      "title": "Disable horizontal scrolling in desktop stamp library",
+      "link": "v/teaser/8e933a6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/8e933a67001db196a007968313bd4965b39ebaa4"
+    },
+    {
+      "version": "e3ed442",
+      "date": "2026-11-21",
+      "title": "Show total stamp count in library heading",
+      "link": "v/teaser/e3ed442/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e3ed4421265de6ce1892ff147dd72b90fdb21e25"
+    },
+    {
+      "version": "c78d67b",
+      "date": "2026-11-21",
+      "title": "Publish desktop text and image edits with one checkmark click",
+      "link": "v/teaser/c78d67b/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c78d67b2c5c1579914d7bbdde29465fbbde70c6d"
+    },
+    {
+      "version": "09aaa94",
+      "date": "2026-11-21",
+      "title": "Use identical back icon geometry across desktop steps",
+      "link": "v/teaser/09aaa94/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/09aaa94a9ec5f4eda260d5973c0e3fc5b981df56"
+    },
+    {
+      "version": "f5494f6",
+      "date": "2026-11-21",
+      "title": "Match editor header adaptation to shape selection header",
+      "link": "v/teaser/f5494f6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/f5494f6e762bdde43d806ecb75601c671b2ce05b"
+    },
+    {
+      "version": "c4e4244",
+      "date": "2026-11-21",
+      "title": "Keep desktop toolbar unchanged in text mode",
+      "link": "v/teaser/c4e4244/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c4e424433ab8ec1fd5183f74f90e85b0461460d7"
+    },
+    {
+      "version": "5c957eb",
+      "date": "2026-11-21",
+      "title": "Finish desktop text mode when drawing starts and hide Done",
+      "link": "v/teaser/5c957eb/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5c957ebc4ab3b62d2efb5ffcd7008745de52939d"
+    },
+    {
+      "version": "df6f223",
+      "date": "2026-11-21",
+      "title": "Remove stamp sound",
+      "link": "v/teaser/df6f223/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/df6f223998358e5ebbd625f9217c7947d77858d0"
+    },
+    {
+      "version": "ce5ad4a",
+      "date": "2026-11-21",
+      "title": "Restore desktop text controls with undo redo and Done",
+      "link": "v/teaser/ce5ad4a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/ce5ad4a04ac2cf86cc932263ea7d30e610c818a3"
+    },
+    {
+      "version": "720c2f6",
+      "date": "2026-11-21",
+      "title": "Add root iOS home screen icon and ICO favicon",
+      "link": "v/teaser/720c2f6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/720c2f6fa298622b1c8385b2e2c934d4e52d29bc"
+    },
+    {
+      "version": "964e111",
+      "date": "2026-11-20",
+      "title": "Reduce catalog requests and skip unused startup tool models",
+      "link": "v/teaser/964e111/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/964e111dc4c673386f06e4e890dbeffa338e894f"
+    },
+    {
+      "version": "d7a5f8a",
+      "date": "2026-11-20",
+      "title": "Remove 3D stamping animation and place flat imprints directly",
+      "link": "v/teaser/d7a5f8a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/d7a5f8a962f3e95c4b676e35461465ca431a17cd"
+    },
+    {
+      "version": "97d0350",
+      "date": "2026-11-20",
+      "title": "Load catalog images through crisp pixel previews",
+      "link": "v/teaser/97d0350/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/97d03506235dfd1b9431929791f3eb08252d46f7"
+    },
+    {
+      "version": "b35f8e6",
+      "date": "2026-11-20",
+      "title": "Restore 3D stamping with models loaded per selected mode",
+      "link": "v/teaser/b35f8e6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/b35f8e65dc108df1176ead1fc35fc3dc9978f3bd"
+    },
+    {
+      "version": "a9032f8",
+      "date": "2026-11-20",
+      "title": "Use Shift G for grid and reserve G for settings",
+      "link": "v/teaser/a9032f8/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a9032f86a387c3b2c6e2195652a117a9bcf45b90"
+    },
+    {
+      "version": "5381a62",
+      "date": "2026-11-20",
+      "title": "Randomize full stamp catalog without repeats and add imprint sound",
+      "link": "v/teaser/5381a62/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5381a623185d6b476192bbc3f912c9924544fca2"
+    },
+    {
+      "version": "a4128dc",
+      "date": "2026-11-20",
+      "title": "Mark active image and text tools with a dot",
+      "link": "v/teaser/a4128dc/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a4128dcf019234eec18021d6583c294f267c65ff"
+    },
+    {
+      "version": "0821a43",
+      "date": "2026-11-20",
+      "title": "Align desktop editor navigation with Figma",
+      "link": "v/teaser/0821a43/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/0821a43b1b19448c6d4ed98a6db475eba5d86a76"
+    },
+    {
+      "version": "d1b118a",
+      "date": "2026-11-20",
+      "title": "Match mobile modal headers to updated Figma design",
+      "link": "v/teaser/d1b118a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/d1b118a611d33c380ba2460e3d85dbb79a696bb1"
+    },
+    {
+      "version": "5d9b4f1",
+      "date": "2026-11-20",
+      "title": "Preserve every signature space across mobile SVG renderers",
+      "link": "v/teaser/5d9b4f1/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5d9b4f13892c04acdfbcbd0835472f624b2f0dc9"
+    },
+    {
+      "version": "fc49d57",
+      "date": "2026-11-20",
+      "title": "Prevent desktop library hover clipping and preserve signature spaces",
+      "link": "v/teaser/fc49d57/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/fc49d574dcd9508fb5815180a9b491a1d75488a0"
+    },
+    {
+      "version": "7b37868",
+      "date": "2026-11-20",
+      "title": "Move pencil on press and release instead of after click",
+      "link": "v/teaser/7b37868/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/7b37868b2842343483e69a8dc040873df29844a1"
+    },
+    {
+      "version": "6620eff",
+      "date": "2026-11-20",
+      "title": "Keep pencil opaque during tap animation",
+      "link": "v/teaser/6620eff/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/6620eff7f67d1e7d6315f415992853acaefdb4bb"
+    },
+    {
+      "version": "1b14a22",
+      "date": "2026-11-20",
+      "title": "Match toolbar opacity states to editor designs",
+      "link": "v/teaser/1b14a22/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/1b14a224d223e455cf037ea3b38091889714951c"
+    },
+    {
+      "version": "1d898f5",
+      "date": "2026-11-20",
+      "title": "Add a subtle pencil tap animation",
+      "link": "v/teaser/1d898f5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/1d898f5e6440e40a8673f659097a1ee6b5a97a40"
+    },
+    {
+      "version": "173890a",
+      "date": "2026-11-20",
+      "title": "Make editor back arrow always navigate to shape selection",
+      "link": "v/teaser/173890a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/173890a21837b05caa066104651bb6ec0da57885"
+    },
+    {
+      "version": "498f4c0",
+      "date": "2026-11-20",
+      "title": "Restore pencil tool in signature editor",
+      "link": "v/teaser/498f4c0/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/498f4c0326e46d92bd7f8bf31d3f14cf6f7a3314"
+    },
+    {
+      "version": "9aae192",
+      "date": "2026-11-20",
+      "title": "Dismiss photo mode outside orbit and keep mobile text palette stationary",
+      "link": "v/teaser/9aae192/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/9aae192fc1911d3c0079fb34e0ec08e296172322"
+    },
+    {
+      "version": "27ab7d5",
+      "date": "2026-11-20",
+      "title": "Remove pencil tool from signature editor toolbar",
+      "link": "v/teaser/27ab7d5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/27ab7d5de08c5537a57551bb33063c52ec841940"
+    },
+    {
+      "version": "462e701",
+      "date": "2026-11-18",
+      "title": "Use mobile keyboard completion and four rotating photo handles",
+      "link": "v/teaser/462e701/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/462e701cd9ea557b30956eafba8a23143aa70951"
+    },
+    {
+      "version": "977b747",
+      "date": "2026-11-18",
+      "title": "Introduce draw image and text modes in the signature editor",
+      "link": "v/teaser/977b747/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/977b747821d0ec458318eaca1793fb0bff1ebf44"
+    },
+    {
+      "version": "e8cb24f",
+      "date": "2026-11-18",
+      "title": "Sample material colors on demand instead of preloading all stamps",
+      "link": "v/teaser/e8cb24f/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e8cb24f86ae033ac540c74acd4332d369c6bc6fe"
+    },
+    {
+      "version": "92092c6",
+      "date": "2026-11-18",
+      "title": "Load library images near viewport and maintain a small imprint reserve",
+      "link": "v/teaser/92092c6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/92092c642cc9d278e566273e0a4733174ef5410d"
+    },
+    {
+      "version": "f7c0c5e",
+      "date": "2026-11-18",
+      "title": "Set mobile apple library scale to 1.27",
+      "link": "v/teaser/f7c0c5e/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/f7c0c5ed944c8adc67e710bca089fbc87509f4e5"
+    },
+    {
+      "version": "d111b5f",
+      "date": "2026-11-18",
+      "title": "Set desktop apple library scale to 1.27",
+      "link": "v/teaser/d111b5f/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/d111b5f27f19a323693d43e3024958e2c69f00a9"
+    },
+    {
+      "version": "ca6bfc9",
+      "date": "2026-11-18",
+      "title": "Limit library scale sliders to new apple signatures",
+      "link": "v/teaser/ca6bfc9/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/ca6bfc986d5c094ee588636a6ff5a005f6bd7758"
+    },
+    {
+      "version": "c960827",
+      "date": "2026-11-18",
+      "title": "Apply new signature scale controls to library cards",
+      "link": "v/teaser/c960827/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c960827da0dc6eeffa5d9c90cbac2a5498bac691"
+    },
+    {
+      "version": "4181043",
+      "date": "2026-11-18",
+      "title": "Add mobile and desktop scale controls for new signature imprints",
+      "link": "v/teaser/4181043/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/41810432f047e4a3b42994d59dfb58150da83a22"
+    },
+    {
+      "version": "65c43ed",
+      "date": "2026-11-18",
+      "title": "Show imprints immediately without reveal animation",
+      "link": "v/teaser/65c43ed/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/65c43ed774d2200172929f91913334ef511080a3"
+    },
+    {
+      "version": "34d91c3",
+      "date": "2026-11-18",
+      "title": "Preserve scaled apple bounds in signature exports",
+      "link": "v/teaser/34d91c3/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/34d91c3fec9ce00589090408d0f0a7ce524259bd"
+    },
+    {
+      "version": "7023df8",
+      "date": "2026-11-18",
+      "title": "Remove Move image button from signature editor",
+      "link": "v/teaser/7023df8/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/7023df854bc72bf5685d4691dbf3117e332c5e99"
+    },
+    {
+      "version": "192a7d9",
+      "date": "2026-11-18",
+      "title": "Predecode catalog imprints and reduce mobile reveal rendering cost",
+      "link": "v/teaser/192a7d9/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/192a7d9776fa7d7da5dfe49e821e4301aa615e19"
+    },
+    {
+      "version": "330e496",
+      "date": "2026-11-18",
+      "title": "Restore stamp placement helpers to fix blank startup screen",
+      "link": "v/teaser/330e496/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/330e496a82e9c65acf17f8cc133c22dcccc73372"
+    },
+    {
+      "version": "9eb2093",
+      "date": "2026-11-17",
+      "title": "Improve photo gestures in signature editor",
+      "link": "v/teaser/9eb2093/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/9eb20938ccd012b700631cce1bd28c1abb96017c"
+    },
+    {
+      "version": "3349796",
+      "date": "2026-11-17",
+      "title": "Restore original imprint animation",
+      "link": "v/teaser/3349796/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/33497967da2f28f7d27bd3a39ededc7be87cbc70"
+    },
+    {
+      "version": "6693fca",
+      "date": "2026-11-17",
+      "title": "Disable textured imprint animation by default",
+      "link": "v/teaser/6693fca/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/6693fca7bdbdd1ae77098a666ab0e6f6f19f65c9"
+    },
+    {
+      "version": "9105b7c",
+      "date": "2026-11-17",
+      "title": "Update teaser signature layout and textured imprint effect",
+      "link": "v/teaser/9105b7c/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/9105b7c6dfbaf6b094b0cd04418122429c8e304f"
+    },
+    {
+      "version": "30899ca",
+      "date": "2026-11-11",
+      "title": "Fix 4K custom stamp sizing",
+      "link": "v/teaser/30899ca/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/30899ca84e704cf55587f9fa94c2ee581519cff3"
+    },
+    {
+      "version": "cfb6e2e",
+      "date": "2026-11-11",
+      "title": "Scale stamp library across large displays",
+      "link": "v/teaser/cfb6e2e/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/cfb6e2e97aae93878a9444c831e7ec5ac1076fad"
+    },
+    {
+      "version": "1b8b317",
+      "date": "2026-11-10",
+      "title": "Let a parent page embed the stamp sign alone so scroll and settings stay with that page.",
+      "link": "v/teaser/1b8b317/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/1b8b317b055dc316ea257cf86034fd6db8de60aa"
+    },
+    {
+      "version": "a335753",
+      "date": "2026-11-10",
+      "title": "Reveal teaser only after apple rolls home on all screens",
+      "link": "v/teaser/a335753/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a3357539282266cff6e1de18ff3bb61be13ab8df"
+    },
+    {
+      "version": "ef3abfe",
+      "date": "2026-11-09",
+      "title": "Let the apple roll home while it is still spinning, and take the next click as soon as it is back.",
+      "link": "v/teaser/ef3abfe/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/ef3abfec07c115a707bc74c226b43da63ac0bdd4"
+    },
+    {
+      "version": "6b4a8cc",
+      "date": "2026-11-08",
+      "title": "Let the next apple click start a roll the moment the apple arrives back.",
+      "link": "v/teaser/6b4a8cc/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/6b4a8cc6081fb7ca9aea4d1471707ca6773dd383"
+    },
+    {
+      "version": "11a5225",
+      "date": "2026-11-08",
+      "title": "Stop the stamp press from selecting page text on the first move.",
+      "link": "v/teaser/11a5225/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/11a5225f60b03b671ab6ace5778af26b410147b8"
+    },
+    {
+      "version": "594808a",
+      "date": "2026-11-07",
+      "title": "Record classic-page visits, Instagram clicks, and custom stamp creates in GA4 before the tag container is configured.",
+      "link": "v/teaser/594808a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/594808ab912b50e2e32a1c230d684daa6fa2d10c"
+    },
+    {
+      "version": "e2a324f",
+      "date": "2026-11-07",
+      "title": "Stop stamp drags from selecting the page, rewind a leaving imprint through its appear motion, and hold the apple off-stage until it can fly in.",
+      "link": "v/teaser/e2a324f/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e2a324ffd83ff077b813f9f005a23742950a8394"
+    },
+    {
+      "version": "acf3ebd",
+      "date": "2026-11-05",
+      "title": "Correct Belgrade in the site description.",
+      "link": "v/teaser/acf3ebd/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/acf3ebdc87e7f0537ec79448b966b40768b22ea9"
+    },
+    {
+      "version": "1cef698",
+      "date": "2026-11-04",
+      "title": "Share phone and desktop seals through one catalog so an admin delete removes a seal for everyone.",
+      "link": "v/teaser/1cef698/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/1cef698d6d65df2f97823d551d588c6ab144012e"
+    },
+    {
+      "version": "a076279",
+      "date": "2026-11-04",
+      "title": "Publish the finished classic signature page so GitHub Pages serves instant modals, a six-stamp phone cap, and one shared seal catalog.",
+      "link": "v/teaser/a076279/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a076279c28b10f72e916e64a600f2cd82cd1af45"
+    },
+    {
+      "version": "dc32556",
+      "date": "2026-11-04",
+      "title": "Keep long apple signature text going around the left side, and keep the mobile keyboard open while typing.",
+      "link": "v/teaser/dc32556/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/dc325569e6276235c8108fa1fa739cf5ce4af2e1"
+    },
+    {
+      "version": "17a7630",
+      "date": "2026-11-03",
+      "title": "Match the apple signature text to the circle's on-screen size.",
+      "link": "v/teaser/17a7630/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/17a76304f53f05ba8ebafd17d2550eccb280fa6b"
+    },
+    {
+      "version": "22e815f",
+      "date": "2026-11-03",
+      "title": "Seat the apple signature text on the inner arc at the circle's type size.",
+      "link": "v/teaser/22e815f/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/22e815f93d88c76fb5281282359a43e29229c98f"
+    },
+    {
+      "version": "39c5d43",
+      "date": "2026-11-03",
+      "title": "Serve the preview media from new file names Telegram has not cached yet.",
+      "link": "v/teaser/39c5d43/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/39c5d43b4743c0b85c302b75e838111b75dd3ea3"
+    },
+    {
+      "version": "1624bd6",
+      "date": "2026-11-03",
+      "title": "Restore the video preview, since the query URL already shows that card.",
+      "link": "v/teaser/1624bd6/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/1624bd6bb98509e2f6f79f99b3cd9930ff5f33a4"
+    },
+    {
+      "version": "9fa6221",
+      "date": "2026-11-03",
+      "title": "Drop the preview video so Telegram can show the title and image card.",
+      "link": "v/teaser/9fa6221/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/9fa6221784541e3ee4f9ad73beba5f305e308e64"
+    },
+    {
+      "version": "23f1ac0",
+      "date": "2026-11-03",
+      "title": "Serve the preview from the same kind of video Telegram already accepted.",
+      "link": "v/teaser/23f1ac0/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/23f1ac0673c841e140581f5ed3a852994eba6d2b"
+    },
+    {
+      "version": "2d80cc5",
+      "date": "2026-11-03",
+      "title": "Double the centered wordmark on the preview video and poster.",
+      "link": "v/teaser/2d80cc5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/2d80cc52460c886ca74f82e302fb7f7c7b88f3f1"
+    },
+    {
+      "version": "bf9e11e",
+      "date": "2026-11-03",
+      "title": "Point the preview at a new poster and video so Telegram does not reuse the old file.",
+      "link": "v/teaser/bf9e11e/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/bf9e11e5a5673527c1dbc8fdd61268fbd12aa0d3"
+    },
+    {
+      "version": "a0d0e72",
+      "date": "2026-11-03",
+      "title": "Pin the wordmark in the center of the preview so Telegram shows that card.",
+      "link": "v/teaser/a0d0e72/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a0d0e720b7b916835c5ad3a15524b9f9cf19c033"
+    },
+    {
+      "version": "62d38f7",
+      "date": "2026-11-03",
+      "title": "Serve the preview from a new JPEG and a video with a real AAC track.",
+      "link": "v/teaser/62d38f7/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/62d38f73790055592557136a0807ca65675cf2a6"
+    },
+    {
+      "version": "946e632",
+      "date": "2026-11-03",
+      "title": "Set the preview description to the short bio line.",
+      "link": "v/teaser/946e632/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/946e632c58f2ce4ee3dd67c7c07f2cf47c983ce0"
+    },
+    {
+      "version": "8c18115",
+      "date": "2026-11-03",
+      "title": "Point the preview card at the clean page URL so Telegram shows it there too.",
+      "link": "v/teaser/8c18115/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/8c18115e266a3937fcb2626de3e6a99407f47892"
+    },
+    {
+      "version": "94a13c5",
+      "date": "2026-11-03",
+      "title": "Give Telegram a JPEG poster and a video that includes the audio track it requires.",
+      "link": "v/teaser/94a13c5/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/94a13c5b1d7fc8afd3043a0f3a8ce69269cad530"
+    },
+    {
+      "version": "973b914",
+      "date": "2026-11-03",
+      "title": "Set the preview title and description so Telegram shows the teaser card.",
+      "link": "v/teaser/973b914/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/973b91435f3571ca14800bac27ebc6af0340bfb9"
+    },
+    {
+      "version": "3e43eea",
+      "date": "2026-11-03",
+      "title": "Point the preview media at a fresh URL so Telegram fetches the stamp card again.",
+      "link": "v/teaser/3e43eea/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/3e43eea1049bca1e16f1e5ae7ad42aea1ddfcd90"
+    },
+    {
+      "version": "f9c5f71",
+      "date": "2026-11-03",
+      "title": "Add an OG video of the stamp trail for link previews.",
+      "link": "v/teaser/f9c5f71/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/f9c5f71e82615e2eb760e3cb3333fbc3c90bf35d"
+    },
+    {
+      "version": "11a17d9",
+      "date": "2026-11-03",
+      "title": "Cap how many stamps stay on the canvas and add the three new default stamps.",
+      "link": "v/teaser/11a17d9/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/11a17d9e38714e4e55722b98366d5c363cf8d972"
+    },
+    {
+      "version": "e4abd18",
+      "date": "2026-11-03",
+      "title": "Add a stamp trail, dye the star theme, shift the lettering, and include the new default stamp.",
+      "link": "v/teaser/e4abd18/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e4abd18a671c847486ebbe576be28c7d06ba8b5c"
+    },
+    {
+      "version": "2b7b0b0",
+      "date": "2026-11-02",
+      "title": "Remove the green ring stamp from the classic catalog.",
+      "link": "v/teaser/2b7b0b0/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/2b7b0b031da1220af75f481955e6c6bf2c4af14a"
+    },
+    {
+      "version": "e316db7",
+      "date": "2026-11-02",
+      "title": "Refresh default stamps from the source folder after removals.",
+      "link": "v/teaser/e316db7/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e316db7600d1cfe06c8e409d4a117d453f41c9a8"
+    },
+    {
+      "version": "2e8a63a",
+      "date": "2026-11-02",
+      "title": "Empty clicks print a random catalog stamp.",
+      "link": "v/teaser/2e8a63a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/2e8a63a8a30eced31f520567d0a4e4f3c805373c"
+    },
+    {
+      "version": "9cd7011",
+      "date": "2026-11-02",
+      "title": "Publish the lighter classic teaser with the new default stamp templates.",
+      "link": "v/teaser/9cd7011/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/9cd70112580402fbf69a3d0900bc2d8d98e52a2b"
+    },
+    {
+      "version": "dd399f9",
+      "date": "2026-11-02",
+      "title": "Use one blue wordmark on desktop, 12px from the top.",
+      "link": "v/teaser/dd399f9/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/dd399f9a0c25c2369d73f95e3a1452bd0f9f8f95"
+    },
+    {
+      "version": "c3b2a2d",
+      "date": "2026-11-02",
+      "title": "Add a screen-height slider for the corner apple next to the light settings.",
+      "link": "v/teaser/c3b2a2d/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c3b2a2d99dd5637f9dcc458534bbf55b36fc107c"
+    },
+    {
+      "version": "956cb34",
+      "date": "2026-11-02",
+      "title": "Center Sign Here in the mobile space between the wordmark and the footer.",
+      "link": "v/teaser/956cb34/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/956cb349da173a31a5cac0a6bf86e591dd187f81"
+    },
+    {
+      "version": "a16e395",
+      "date": "2026-11-02",
+      "title": "Make placed stamps 1.2× larger on mobile.",
+      "link": "v/teaser/a16e395/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a16e3955decac5dcd9e78136242ce9e1d5c4a7f4"
+    },
+    {
+      "version": "270666a",
+      "date": "2026-11-02",
+      "title": "Drop the crossed-out signature scribbles and fade Site Credits to 32%.",
+      "link": "v/teaser/270666a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/270666a1442a07f83cc0abb8d9861a29bee4dfd0"
+    },
+    {
+      "version": "c83679a",
+      "date": "2026-11-02",
+      "title": "Paint the corner apple stem cinnamon and leave the body green.",
+      "link": "v/teaser/c83679a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/c83679a941415d6c237b438d7023e7fc8eafa9f8"
+    },
+    {
+      "version": "50add34",
+      "date": "2026-11-01",
+      "title": "Show the corner apple and its roll on the classic teaser.",
+      "link": "v/teaser/50add34/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/50add34bcfab58cbc8a64e54a0fccac76f7f0460"
+    },
+    {
+      "version": "7621bac",
+      "date": "2026-11-01",
+      "title": "Publish the classic teaser with the wordmark raised under the nav.",
+      "link": "v/teaser/7621bac/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/7621bace27b34727099bcbf781636f6739f54b97"
+    },
+    {
+      "version": "91e5f43",
+      "date": "2026-10-29",
+      "title": "Publish the teaser with the faster off-screen apple roll.",
+      "link": "v/teaser/91e5f43/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/91e5f43c1ab318290dc708cfcca7433fb9effa94"
+    },
+    {
+      "version": "fe0db39",
+      "date": "2026-10-29",
+      "title": "Publish the teaser with the plane tab as the default.",
+      "link": "v/teaser/fe0db39/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/fe0db3917997914df4815cfb0c1c96540fa8a005"
+    },
+    {
+      "version": "4725c40",
+      "date": "2026-10-29",
+      "title": "Publish the current teaser so the live page shows the blue crosshair theme, folder-42 prints, chrome and pearl, the apple roll, and the updated apple signature vector.",
+      "link": "v/teaser/4725c40/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/4725c40c1a77a4f9d3eb90b7e6fdb81ce1e03977"
+    },
+    {
+      "version": "003aead",
+      "date": "2026-10-27",
+      "title": "Publish the current teaser so the live page defaults to shader 01, the key-2 theme, the new apple, Pearl MatCap, and the stamp gesture, and the catalog keeps only the three theme-01 prints in #00FBFF, #FCF52E, and #02FFAB.",
+      "link": "v/teaser/003aead/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/003aead70b9f235250ebd005bfa4fe34a1940249"
+    },
+    {
+      "version": "f6a9c56",
+      "date": "2026-10-26",
+      "title": "Bring the published teaser up to the page being designed, so a click flips the apple once on its side over two seconds and returns it to the same pose.",
+      "link": "v/teaser/f6a9c56/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/f6a9c56f9eaf08f8840b87997805692d5acfc1ef"
+    },
+    {
+      "version": "8fbaaca",
+      "date": "2026-10-26",
+      "title": "Bring the published teaser up to the page being designed, so a click on the apple turns it once and a click beside it still leaves a stamp.",
+      "link": "v/teaser/8fbaaca/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/8fbaacae38ea208e33f84a42a08b31912953b442"
+    },
+    {
+      "version": "dc6b6da",
+      "date": "2026-10-22",
+      "title": "Bring the published teaser up to the page being designed, so the default seals, the first-screen stamp pool, and the Instagram link match the current preview.",
+      "link": "v/teaser/dc6b6da/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/dc6b6da1bf82102d2ab20d4fdcb8bc09b6fbea2d"
+    },
+    {
+      "version": "6c8283e",
+      "date": "2026-10-22",
+      "title": "Bring the published teaser up to the page being designed, so the apple entrance, signature catalog, and hover details match the current preview.",
+      "link": "v/teaser/6c8283e/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/6c8283ef4d459fbf38d33241e4a5ae002d0bd514"
+    },
+    {
+      "version": "297b341",
+      "date": "2026-10-22",
+      "title": "Bring the published teaser up to the page being designed, so type, credits, the signature grid, and the apple entrance match the current preview.",
+      "link": "v/teaser/297b341/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/297b341687cbd3692cdfe57e6f634d0d2a50ed5f"
+    },
+    {
+      "version": "e4c7cda",
+      "date": "2026-10-21",
+      "title": "Add a Draw Signature editor and a shared signature library.",
+      "link": "v/teaser/e4c7cda/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e4c7cda15d7292029f978d9bfbc83e0d2329b302"
+    },
+    {
+      "version": "a72eff7",
+      "date": "2026-10-21",
+      "title": "Open the teaser on the sign line, and fade the rest of the page in only after its assets have loaded.",
+      "link": "v/teaser/a72eff7/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/a72eff758b10a984e46fc532c43aaed52a41f4af"
+    },
+    {
+      "version": "20e81a0",
+      "date": "2026-10-21",
+      "title": "Let a tap anywhere on the teaser background drop a stamp in Safari, and keep the mobile page to one screen.",
+      "link": "v/teaser/20e81a0/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/20e81a092b48f4590cd0a7b0c653b094523980ee"
+    },
+    {
+      "version": "31331ee",
+      "date": "2026-10-21",
+      "title": "Tilt the viewport apple a little when a drag starts on it, then ease that turn back without dropping a stamp.",
+      "link": "v/teaser/31331ee/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/31331ee44aa05d559398bd52ba43c80e13b00280"
+    },
+    {
+      "version": "5ae9427",
+      "date": "2026-10-20",
+      "title": "Use the green apple mark as the teaser favicon so the tab shows the artwork.",
+      "link": "v/teaser/5ae9427/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5ae9427cda09ce42eb695d3142c68ece12dfddfe"
+    },
+    {
+      "version": "2952dd2",
+      "date": "2026-10-20",
+      "title": "Pin the mobile footer to the viewport so Website soon stays on the screen when the phone is taller than the artboard.",
+      "link": "v/teaser/2952dd2/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/2952dd20a78024666cdaa3d6a1a60d0eb2bb77d6"
+    },
+    {
+      "version": "95733e8",
+      "date": "2026-10-20",
+      "title": "Anchor the viewport apple to the top of the screen so a taller page no longer slides it down.",
+      "link": "v/teaser/95733e8/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/95733e876f87a7e88e60ec32fd0b38be03417469"
+    },
+    {
+      "version": "2b0a7f3",
+      "date": "2026-10-20",
+      "title": "Let each click launch its own stamp flight so a new one can start while another is still in the air.",
+      "link": "v/teaser/2b0a7f3/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/2b0a7f3a3e72e8e42a2b30ef8832a81cd5be5854"
+    },
+    {
+      "version": "d25764a",
+      "date": "2026-10-20",
+      "title": "Paint each crosshair theme across the page so the viewport follows the cycle.",
+      "link": "v/teaser/d25764a/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/d25764ac521adec9f96e8e446087c61296c0d28d"
+    },
+    {
+      "version": "f6f76b3",
+      "date": "2026-10-20",
+      "title": "Cycle the crosshair through olive and mint themes so the teaser copy, stamps, and lettering change together.",
+      "link": "v/teaser/f6f76b3/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/f6f76b3a84d69022e1f7bcc2c119bf50c95bdc2b"
+    },
+    {
+      "version": "5538c11",
+      "date": "2026-10-20",
+      "title": "Remove the outlined Яблоко · L button so the apple panel opens from the L key.",
+      "link": "v/teaser/5538c11/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/5538c118ba83bc159f5c33ff88556cbf7574f0ba"
+    },
+    {
+      "version": "e5761d4",
+      "date": "2026-10-20",
+      "title": "Match the mobile footer to the phone frame so Website soon and the crosshair sit on the artboard.",
+      "link": "v/teaser/e5761d4/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/e5761d4cedf19df1d6d0640e23ff8c1c4eb5b4d9"
+    },
+    {
+      "version": "47bbd2c",
+      "date": "2026-10-20",
+      "title": "Raise the mobile apple on the 375 artboard so the fruit sits higher in the phone frame.",
+      "link": "v/teaser/47bbd2c/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/47bbd2cb60bf81c3f825519b09dbf87d3cb8bc0a"
+    },
+    {
+      "version": "276111c",
+      "date": "2026-10-20",
+      "title": "Scale the mobile teaser from the 375 artboard so the phone frame stays one picture.",
+      "link": "v/teaser/276111c/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/276111cb336e5f17f034eb5c92449d4c2697a77b"
+    },
+    {
+      "version": "4f5e63b",
+      "date": "2026-10-20",
+      "title": "Match the green apple to the new ink so the fruit and the stamp stay the same color.",
+      "link": "v/teaser/4f5e63b/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/4f5e63bffa2f42079495e024be345c11891151e8"
+    },
+    {
+      "version": "d7e1db9",
+      "date": "2026-10-20",
+      "title": "Set the mobile apple to the tuned pose so the fruit sits in the phone frame.",
+      "link": "v/teaser/d7e1db9/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/d7e1db96dad846a36f2dcd5d93f5ae8933ebb5c6"
+    },
+    {
+      "version": "68da74e",
+      "date": "2026-10-20",
+      "title": "Show the mobile teaser through 440px so wider phones keep the mobile frame.",
+      "link": "v/teaser/68da74e/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/68da74e6236699b37e8c9b9fcafdeb068c19b0f8"
+    },
+    {
+      "version": "3a3b4bd",
+      "date": "2026-10-20",
+      "title": "Publish the Vanok teaser on its own site so the production homepage can stay as it is.",
+      "link": "v/teaser/3a3b4bd/",
+      "source": "https://github.com/fovkotov/vanok-teaser/commit/3a3b4bd5c34f9a48d095227e52f05ea5f084a925"
+    }
+  ],
+  "belt": [
+    {
+      "version": "1f6a291",
+      "date": "2026-11-09",
+      "title": "Publish belt conveyor prototype for GitHub Pages.",
+      "link": "v/belt/1f6a291/",
+      "source": "https://github.com/fovkotov/vanok-belt/commit/1f6a2917d6a0fb8acbaa36d20c2d58d8de4b277c"
+    }
+  ],
+  "conveyor": [
+    {
+      "version": "6b8bde5",
+      "date": "2026-11-23",
+      "title": "Match the loop seam to the case spacing",
+      "link": "v/conveyor/6b8bde5/",
+      "source": "https://github.com/fovkotov/vanok-conveyor/commit/6b8bde58581d1e3bc2d455d47bbb35e80d426806"
+    },
+    {
+      "version": "0d94557",
+      "date": "2026-11-23",
+      "title": "Show View case cursor across the full case",
+      "link": "v/conveyor/0d94557/",
+      "source": "https://github.com/fovkotov/vanok-conveyor/commit/0d94557400c08b0f60de1f1a1dd42a1c4ab3a5b2"
+    },
+    {
+      "version": "2d7323a",
+      "date": "2026-11-23",
+      "title": "Publish Vanök conveyor portfolio",
+      "link": "v/conveyor/2d7323a/",
+      "source": "https://github.com/fovkotov/vanok-conveyor/commit/2d7323a137fccc9a10db7c007259c2106b858aa0"
+    }
+  ],
+  "scroll": [
+    {
+      "version": "07ab265",
+      "date": "2026-12-07",
+      "title": "Publish the Vanök case scroll experiment",
+      "link": "v/scroll/07ab265/?experiment=scroll",
+      "source": "https://github.com/fovkotov/vanok-case-scroll/commit/07ab26511fcfc65a9c0fcf1811c7b2c84955775f"
+    }
+  ],
+  "early-stairs": [
+    {
+      "version": "63c500a",
+      "date": "2026-11-09",
+      "title": "Publish the later escalator pass so the live board keeps the 16:9 and 9:16 faces and picks up the higher scroll boost with a 420ms ease.",
+      "link": "v/early-stairs/63c500a/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/63c500a6abac6654c3e052b45972e0dfaec3e665"
+    },
+    {
+      "version": "3a195ec",
+      "date": "2026-11-08",
+      "title": "Publish the current escalator board with a threefold phone scroll boost while the gesture lasts, so this site can live apart from the teaser.",
+      "link": "v/early-stairs/3a195ec/",
+      "source": "https://github.com/fovkotov/vanok-board/commit/3a195ec63c62b230c3958c14fc150c87a9145895"
+    }
+  ]
+}
